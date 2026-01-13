@@ -1,0 +1,28 @@
+// src/common/constants.js
+
+export const MSG = {
+  // Auth / state
+  GET_STATE: 'GET_STATE',
+  SET_TOKEN: 'SET_TOKEN',
+  CLEAR_TOKEN: 'CLEAR_TOKEN',
+
+  // Screenshot
+  CAPTURE_VISIBLE: 'CAPTURE_VISIBLE',
+  START_SELECTION: 'START_SELECTION',
+  SELECTION_RESULT: 'SELECTION_RESULT',
+
+  // Recording
+  START_RECORDING: 'START_RECORDING',
+  STOP_RECORDING: 'STOP_RECORDING',
+  RECORDING_STATUS: 'RECORDING_STATUS',
+
+  // Upload lifecycle (optional UI hooks)
+  UPLOAD_PROGRESS: 'UPLOAD_PROGRESS',
+  UPLOAD_DONE: 'UPLOAD_DONE',
+  UPLOAD_ERROR: 'UPLOAD_ERROR',
+
+  // Internal recorder messages (recorder.html <-> background)
+  RECORDER_START: 'RECORDER_START',
+  RECORDER_STOP: 'RECORDER_STOP',
+  RECORDER_BLOB: 'RECORDER_BLOB',
+};

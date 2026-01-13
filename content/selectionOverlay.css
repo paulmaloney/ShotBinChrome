@@ -1,0 +1,17 @@
+/* src/content/selectionOverlay.css */
+
+#shotbin-select-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  cursor: crosshair;
+  background: rgba(0, 0, 0, 0.15);
+}
+
+#shotbin-select-box {
+  position: fixed;
+  border: 2px dashed #ffffff;
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>ShotBin – Extension Settings</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>ShotBin Extension</h1>
+
+    <section class="card">
+      <h2>Account</h2>
+
+      <div id="authed" hidden>
+        <p class="status ok">
+          Connected as <strong id="userLabel">–</strong>
+        </p>
+        <button id="logoutBtn" class="danger">Disconnect</button>
+      </div>
+
+      <div id="unauthed" hidden>
+        <p class="status warn">
+          Not connected to ShotBin
+        </p>
+
+        <label>
+          API Token
+          <input
+            id="tokenInput"
+            type="text"
+            placeholder="Paste your ShotBin API token"
+            spellcheck="false"
+            autocomplete="off"
+          />
+        </label>
+
+        <button id="saveBtn">Connect</button>
+
+        <p class="hint">
+          Get your token from your ShotBin account settings.
+        </p>
+      </div>
+
+      <p id="msg" class="msg"></p>
+    </section>
+  </div>
+
+  <script type="module" src="options.js"></script>
+</body>
+</html>
