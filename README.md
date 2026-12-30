@@ -1,0 +1,3 @@
+# Capture screenshots and record tabs, then instantly share with ShotBin.
+
+This is the Google Chrome browser add-on.
